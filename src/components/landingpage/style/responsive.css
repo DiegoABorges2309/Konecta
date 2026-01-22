@@ -1,0 +1,214 @@
+/* Responsive Design para Landing Page */
+
+/* Tablets y dispositivos medianos */
+@media (max-width: 1024px) {
+    header {
+        gap: 50px;
+        flex-wrap: wrap;
+        padding: 10px;
+        height: auto;
+        min-height: 80px;
+    }
+    
+    #urls {
+        gap: 15px;
+        font-size: 14px;
+    }
+    
+    #buttoms {
+        gap: 8px;
+    }
+    
+    #cajas {
+        gap: 20px;
+    }
+    
+    .cajaBeneficios {
+        width: 240px;
+        min-height: 350px;
+    }
+    
+    #postulantes {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    #postulantes img {
+        max-width: 300px;
+    }
+}
+
+/* Móviles grandes */
+@media (max-width: 768px) {
+    header {
+        gap: 20px;
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+    }
+    
+    #logo h1 {
+        font-size: 40px;
+    }
+    
+    #urls {
+        gap: 10px;
+        font-size: 12px;
+        justify-content: center;
+    }
+    
+    #buttoms {
+        gap: 10px;
+    }
+    
+    .titulos {
+        font-size: 24px;
+        line-height: 35px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    
+    #inicio {
+        padding: 10px;
+    }
+    
+    #inicio p {
+        margin-left: 20px;
+        margin-right: 20px;
+        font-size: 16px;
+    }
+    
+    #buttoms2 {
+        margin-left: 20px;
+        flex-direction: column;
+        gap: 10px;
+        width: fit-content;
+    }
+    
+    #cajas {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 0 10px;
+    }
+    
+    .cajaBeneficios {
+        width: 100%;
+        max-width: 300px;
+        min-height: auto;
+    }
+    
+    #text {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+    
+    #tituloPostulantes {
+        font-size: 20px;
+        text-align: center;
+    }
+    
+    .beneficiosP {
+        font-size: 16px;
+        margin-left: 20px;
+    }
+    
+    .textBeneficioPostulantes {
+        font-size: 14px;
+        margin-left: 25px;
+        margin-right: 20px;
+    }
+}
+
+/* Móviles pequeños */
+@media (max-width: 480px) {
+    #logo img {
+        width: 25px;
+    }
+    
+    #logo h1 {
+        font-size: 32px;
+    }
+    
+    #urls {
+        font-size: 11px;
+        gap: 8px;
+    }
+    
+    #buttoms Button {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+    
+    .titulos {
+        font-size: 20px;
+        line-height: 28px;
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+    
+    #inicio p {
+        font-size: 14px;
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+    
+    #buttoms2 {
+        margin-left: 15px;
+        width: 100%;
+        max-width: 250px;
+    }
+    
+    #buttoms2 Button {
+        width: 100%;
+    }
+    
+    .cajaBeneficios img {
+        width: 140px;
+    }
+    
+    #text {
+        font-size: 14px;
+    }
+    
+    #slogan {
+        font-size: 16px;
+        margin: 10px;
+    }
+    
+    .beneficiosP {
+        font-size: 14px;
+    }
+    
+    .textBeneficioPostulantes {
+        font-size: 12px;
+    }
+}
+
+/* Ajustes para pantallas muy pequeñas */
+@media (max-width: 320px) {
+    header {
+        padding: 10px;
+    }
+    
+    #logo h1 {
+        font-size: 28px;
+    }
+    
+    .titulos {
+        font-size: 18px;
+        line-height: 24px;
+    }
+    
+    #inicio p {
+        font-size: 13px;
+    }
+    
+    .cajaBeneficios {
+        padding: 10px;
+    }
+    
+    .cajaBeneficios img {
+        width: 120px;
+    }
+}

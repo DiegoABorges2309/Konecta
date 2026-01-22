@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Gurajada&display=swap');
+
+.gurajada-regular {
+    font-family: "Gurajada", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#init{
+    background-image: linear-gradient(to left top, #157582, #00233E);
+    min-height: 100vh;
+    width: 100%;
+}
+header{
+    background-color: white;
+    position: relative;
+    display: flex;
+    gap: 250px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 4vw;
+    padding: 5px;
+    min-height: 60px;
+}
+
+#logo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+#logo img {
+    width: 30px;
+    margin: 0px;
+}
+
+#logo h1 {
+    font-family: Gurajada, sans-serif;
+    font-size: 55px;
+    margin: 0px;
+    color: #00233E;
+}
+
+.links{
+    text-decoration: none;
+    color: black;
+}
+
+.links:hover{
+    color: #0A8A9C;
+}
+
+#urls {
+    display: flex;
+    gap: 2vw;
+    font-family: Inter, sans-serif;
+    flex-wrap: wrap;
+}
+
+#buttoms{
+    display: flex;
+    gap: 10px;
+}
+
+#btonR{
+    background: none;
+    color: #00233E;
+    border: 1px solid #00233E;
+    font-family: Inter, sans-serif;
+}
+
+#btonR:hover{
+    background-color: #00233E;
+    color: white;
+}
+
+#btonR:active{
+    background-color: white;
+    color: #00233E;
+}
+
+#btonI{
+    background-image: linear-gradient(to left, #2E98A7, #0A8A9C);
+    color: white;
+    font-family: Inter, sans-serif;
+    border: none;
+}
+
+#btonI:hover{
+    background-image: linear-gradient(to left, #3DD0E5, #3DD0E5);
+    color: #00233E;
+}
+
+#btonI:active{
+    background-image: linear-gradient(to left, #2E98A7, #0A8A9C);
+    color: white;
+}
